@@ -1,0 +1,17 @@
+{
+  "name": "devin-sakura-theme",
+  "version": "0.1.0",
+  "description": "非官方 Devin 桌面客户端全局主题：粉紫玻璃皮肤、聊天气泡与动漫少女背景。",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "check": "node loader.mjs --check",
+    "start": "node loader.mjs",
+    "apply": "node live-apply.mjs",
+    "verify": "node verify.mjs"
+  }
+}
